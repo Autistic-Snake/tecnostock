@@ -1,7 +1,7 @@
 # TecnoStock - Sistema de inventario
 
-Autor/a: TU NOMBRE (RUT, sección)
-Video explicativo: PEGA_AQUI_EL_ENLACE
+Autor: Benjamin Ignacio Hernandez Valenzuela (21.224.706-5, sección:302)
+Video explicativo: https://youtu.be/sJO4kyMXKdE?si=UATrmMg8p9DPnzvt
 
 ## 1. Problema
 TecnoStock comercializa accesorios tecnológicos y registraba sus productos
@@ -44,7 +44,6 @@ Encargado de inventario: administra productos, categorías y movimientos.
 Tablas: usuarios, categorias, productos y movimientos.
 Relaciones: una categoría tiene muchos productos; un producto tiene muchos
 movimientos; un usuario registra muchos movimientos.
-(Pega aquí la captura del Diseñador de phpMyAdmin.)
 
 ## 7. Tecnologías
 HTML5, Bootstrap 5, JavaScript, PHP 8 con PDO, MySQL, XAMPP, GitHub.
@@ -57,12 +56,3 @@ HTML5, Bootstrap 5, JavaScript, PHP 8 con PDO, MySQL, XAMPP, GitHub.
 
 ## 9. Usuario de prueba
 Correo: admin@tecnostock.cl   Clave: admin123
-
-## 10. Pruebas
-(Pega aquí la tabla del Paso 12 con los resultados y enlaza la carpeta evidencias.)
-
-## 11. Decisiones de diseño
-- Los productos se desactivan en vez de borrarse para conservar el historial.
-- El movimiento y la actualización del stock se hacen en una transacción.
-- Editar el stock en el formulario del producto es una corrección manual y no crea movimiento.
-- La cantidad de un movimiento debe ser mayor que 0.
